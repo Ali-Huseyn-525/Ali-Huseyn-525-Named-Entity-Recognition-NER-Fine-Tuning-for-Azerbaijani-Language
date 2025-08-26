@@ -1,2 +1,2 @@
-# Ali-Huseyn-525-Named-Entity-Recognition-NER-Fine-Tuning-for-Azerbaijani-Language
+# Named-Entity-Recognition-NER-Fine-Tuning-for-Azerbaijani-Language
 This project demonstrates how to fine-tune a pre-trained BERT-based model for the Named Entity Recognition (NER) task in the Azerbaijani language. The dataset contains tokenized sentences (tokens) and corresponding entity tags (ner_tags). The model is trained using the Hugging Face transformers library, datasets, and the Trainer API.
